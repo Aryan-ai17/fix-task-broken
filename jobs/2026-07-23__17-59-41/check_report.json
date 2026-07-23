@@ -1,0 +1,10 @@
+{
+  "results": [
+    {
+      "checks": {},
+      "cost_usd": null,
+      "task_name": "",
+      "error": "Check trial failed with RuntimeError: Docker compose command failed for environment check-log-report. Command: docker compose --project-name check-log-report__tjoavpr__env --project-directory C:\\Users\\aryan\\AppData\\Local\\Temp\\harbor-check-zjvk4q50\\check-log-report\\environment -f C:\\Users\\aryan\\AppData\\Local\\Temp\\tmpldcx__r0\\check-log-report__TJoAVPr__env-docker-compose-resources.json -f C:\\Users\\aryan\\AppData\\Roaming\\uv\\tools\\harbor\\Lib\\site-packages\\harbor\\environments\\docker\\docker-compose-prebuilt.yaml -f C:\\Users\\aryan\\AppData\\Local\\Temp\\tmpmr6xz56i\\docker-compose-environment.json -f C:\\Users\\aryan\\AppData\\Local\\Temp\\tmp33dosbl7\\docker-compose-mounts.json up --detach --wait. Return code: 1. Stdout: unable to get image 'python:3.13-slim': failed to connect to the docker API at npipe:////./pipe/dockerDesktopLinuxEngine; check if the path is correct and if the daemon is running: open //./pipe/dockerDesktopLinuxEngine: The system cannot find the file specified.\n. Stderr: None. \nTrial artifacts: jobs\\2026-07-23__17-59-41\\check-log-report__TJoAVPr"
+    }
+  ]
+}

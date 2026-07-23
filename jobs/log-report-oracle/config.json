@@ -1,0 +1,9 @@
+{
+    "job_name": "log-report-oracle",
+    "n_concurrent_trials": 1,
+    "tasks": [
+        {
+            "path": "."
+        }
+    ]
+}

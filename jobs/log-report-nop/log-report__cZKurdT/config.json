@@ -1,0 +1,11 @@
+{
+    "task": {
+        "path": "."
+    },
+    "trial_name": "log-report__cZKurdT",
+    "trials_dir": "jobs\\log-report-nop",
+    "agent": {
+        "name": "nop"
+    },
+    "job_id": "dfac9607-21ce-4cc6-845c-0b84ff4e74ce"
+}
